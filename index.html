@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lean Manufacturing Insights Dashboard 2026</title>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root {
+      --bg-page: #0f172a;
+      --bg-card: #1e293b;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-glow: #8b5cf6;
+      --success: #10b981;
+      --border: #334155;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text-primary);
+      background: var(--bg-page);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header h1 {
+      font-size: 2.5rem;
+      margin: 0 0 0.5rem 0;
+      background: linear-gradient(135deg, var(--accent), var(--accent-glow));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.02em;
+    }
+
+    .header p {
+      color: var(--text-secondary);
+      font-size: 1.1rem;
+      margin: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      border-color: var(--accent);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-header h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      color: var(--text-primary);
+    }
+
+    .card-header i {
+      color: var(--accent-glow);
+    }
+
+    .insight-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .insight-list li {
+      margin-bottom: 1.5rem;
+    }
+
+    .insight-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .insight-title {
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .insight-desc {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .why-matters {
+      background: rgba(99, 102, 241, 0.1);
+      border-left: 3px solid var(--accent);
+      padding: 0.75rem 1rem;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.9rem;
+    }
+
+    .why-matters strong {
+      color: var(--accent-glow);
+      display: block;
+      margin-bottom: 0.25rem;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .recommendations {
+      background: linear-gradient(to bottom right, var(--bg-card), rgba(99, 102, 241, 0.05));
+      grid-column: 1 / -1;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.25rem 0.5rem;
+      background: rgba(16, 185, 129, 0.1);
+      color: var(--success);
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    @media print {
+      body { background: #fff; color: #000; padding: 0; }
+      .card { border: 1px solid #ccc; box-shadow: none; break-inside: avoid; }
+      .header h1 { color: #000; -webkit-text-fill-color: #000; }
+      .why-matters { background: #f8f9fa; border-left-color: #666; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Lean Manufacturing Insights 2026</h1>
+      <p>Visionary Intelligence Dashboard for True North Excellence</p>
+    </header>
+
+    <div class="grid">
+      <!-- Academic & Research Synthesis -->
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="microscope"></i>
+          <h2>Academic & Research Synthesis</h2>
+        </div>
+        <ul class="insight-list">
+          <li>
+            <div class="insight-title">Digital Value Stream Mapping (DVSM)</div>
+            <div class="insight-desc">Recent studies highlight the shift from static VSM to real-time Digital VSM using AI and Digital Twins to continuously measure waste and optimize production lines 【web-mdpi-7ebf93eb】【web-nist-19b7571e】.</div>
+            <div class="why-matters">
+              <strong>Why this matters</strong>
+              Consultancy clients will increasingly demand data-driven, real-time VSM rather than traditional paper-based mapping. This is a prime opportunity to upgrade existing VSM training modules.
+            </div>
+          </li>
+          <li>
+            <div class="insight-title">Energy Value Stream Mapping (EVSM)</div>
+            <div class="insight-desc">Research emphasizes integrating Lean tools with energy consumption analysis (EVSM) to reduce environmental impact and energy costs in manufacturing processes 【web-mdpi-d4fac45e】.</div>
+            <div class="why-matters">
+              <strong>Why this matters</strong>
+              With rising energy costs and sustainability mandates, offering EVSM training positions the consultancy as a forward-thinking partner in "Green Lean."
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Industry News & Market Trends -->
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="trending-up"></i>
+          <h2>Industry News & Market Trends</h2>
+        </div>
+        <ul class="insight-list">
+          <li>
+            <div class="insight-title">UK Reshoring & Supply Chain Resilience</div>
+            <div class="insight-desc">44% of UK organizations are investing in reshoring in 2026, driven by supply chain disruptions and geopolitical tensions. Manufacturers are investing heavily in automation to offset local labor costs 【web-capgemini-4620b7da】【web-mpemagazine-8b500f0a】.</div>
+            <div class="why-matters">
+              <strong>Why this matters</strong>
+              Consultancy services must pivot to help clients apply Lean principles to newly reshored, highly automated facilities, focusing on supply chain risk modeling.
+            </div>
+          </li>
+          <li>
+            <div class="insight-title">Cost Pressures & Modest Growth</div>
+            <div class="insight-desc">UK manufacturing faces rising employment costs and weak domestic demand, though modest growth (0.9%) is expected. Firms are prioritizing operational efficiency to protect margins 【web-makeuk-13db415e】【web-makeuk-5b4ff014】.</div>
+            <div class="why-matters">
+              <strong>Why this matters</strong>
+              Sales pitches should heavily emphasize rapid ROI and cost-reduction through Lean implementation, as capital expenditure is highly scrutinized.
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Social Media & Professional Network Pulse -->
+      <div class="card">
+        <div class="card-header">
+          <i data-lucide="users"></i>
+          <h2>Social Media & Professional Pulse</h2>
+        </div>
+        <ul class="insight-list">
+          <li>
+            <div class="insight-title">The Rise of "Lean 4.0" & Agentic AI</div>
+            <div class="insight-desc">LinkedIn discussions from factory managers highlight the transition from "clipboards and stopwatches" to Lean 4.0. Agentic AI is actively reasoning about inefficiencies and recommending corrective actions 【web-f7i-3a36aa40】【web-decisyon-6885554d】.</div>
+            <div class="why-matters">
+              <strong>Why this matters</strong>
+              Traditional Lean practitioners are feeling left behind by technology. Training programs must bridge the gap between classic Toyota Production System (TPS) principles and modern IIoT/AI tools.
+            </div>
+          </li>
+          <li>
+            <div class="insight-title">Data Silos & Measurement Infrastructure</div>
+            <div class="insight-desc">A major pain point is the lack of baseline data. Successful Lean Six Sigma programs in 2026 prioritize building real-time OEE monitoring infrastructure before launching DMAIC projects 【web-teeptrak-255f2885】.</div>
+            <div class="why-matters">
+              <strong>Why this matters</strong>
+              Consultants should offer "Data Readiness" assessments as a precursor to traditional Lean training, ensuring clients have the infrastructure to measure success.
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Opportunity & Innovation Analysis -->
+      <div class="card recommendations">
+        <div class="card-header">
+          <i data-lucide="lightbulb"></i>
+          <h2>Opportunity & Innovation Analysis (R&D Recommendations)</h2>
+        </div>
+        <p class="insight-desc" style="margin-bottom: 1.5rem;">
+          Based on a comparison between current industry trends and True North Excellence's existing portfolio (which heavily features traditional TPS, Green Belt, and Visual Management 【web-truenorthexcellence-f95f8850】【web-truenorthexcellence-3002882c】【web-truenorthexcellence-eaf819a1】), the following capability gaps and product concepts have been identified:
+        </p>
+        
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin-bottom: 0;">
+          <div>
+            <span class="tag">New Training Module</span>
+            <div class="insight-title">1. Lean 4.0 & AI Integration Masterclass</div>
+            <div class="insight-desc">A course designed to bridge the gap between traditional Lean (TPS) and Industry 4.0. Teaches operations leaders how to integrate Agentic AI and IIoT with classic continuous improvement frameworks.</div>
+          </div>
+          <div>
+            <span class="tag">New Consultancy Framework</span>
+            <div class="insight-title">2. Digital & Energy VSM (D-EVSM)</div>
+            <div class="insight-desc">Upgrade the traditional Value Stream Mapping service to include Digital Twin simulations and Energy consumption tracking, addressing both efficiency and sustainability mandates.</div>
+          </div>
+          <div>
+            <span class="tag">Service Extension</span>
+            <div class="insight-title">3. Reshoring Operational Readiness</div>
+            <div class="insight-desc">A specialized consulting package for UK manufacturers bringing operations back home. Focuses on applying Lean principles to highly automated, newly established domestic facilities.</div>
+          </div>
+          <div>
+            <span class="tag">New Assessment Tool</span>
+            <div class="insight-title">4. Lean Data Infrastructure Audit</div>
+            <div class="insight-desc">A pre-consulting service that evaluates a factory's IIoT and data collection capabilities to ensure they are ready for advanced DMAIC projects and real-time OEE monitoring.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
